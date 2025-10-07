@@ -1,2 +1,3 @@
-# CalculadoraDeFormaGeometrica_Java
-Atividade acadêmica sobre Calculadora de formas geométricas em Java
+# Calculadora de Áreas em Java
+
+Projeto acadêmico em Java que funciona como uma **calculadora de áreas** para figuras geométricas, utilizando **entrada de dados via console** e conceitos básicos de programação.
